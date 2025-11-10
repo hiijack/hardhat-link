@@ -1,0 +1,16 @@
+{
+  "name": "hardhat-link",
+  "version": "1.0.0",
+  "main": "hardhat.config.js",
+  "type": "module",
+  "scripts": {
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "description": "",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.3",
+    "hardhat": "^3.0.12"
+  }
+}
